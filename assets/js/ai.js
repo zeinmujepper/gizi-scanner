@@ -13,7 +13,7 @@
       reader.onerror = () => reject(new Error("Gagal membaca gambar."));
       reader.readAsDataURL(file);
     });
-    const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + encodeURIComponent(sessionApiKey);
+    const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=" + encodeURIComponent(sessionApiKey);
     const prompt = `Identifikasi makanan pada gambar. Berikan perkiraan komposisi makanan dan nutrisi secara hati-hati. Jawab HANYA JSON valid dengan bentuk:
 {"foods":[{"name":"nama makanan","portion_grams":150,"calories":200,"protein":8,"carbs":30,"fat":5,"fiber":3}],"notes":"catatan ketidakpastian"}
 Nilai nutrisi adalah perkiraan untuk seluruh porsi yang terlihat, bukan per 100 gram. Jika tidak yakin, jelaskan dalam notes. Jangan mengarang kepastian.`;
