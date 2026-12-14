@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gizi Scanner — HTML, CSS & JavaScript
 
 Versi ini sudah dirombak dari PHP + MySQL menjadi aplikasi frontend statis. Tidak memerlukan XAMPP, PHP, MySQL, atau proses import SQL.
@@ -39,3 +40,6 @@ AI dapat salah mengenali makanan dan memperkirakan ukuran porsi. Selalu periksa 
 
 ## File lama
 File PHP dan `database.sql` tidak lagi diperlukan. Boleh dihapus setelah memastikan versi statis berjalan.
+=======
+# gizi-scanner
+>>>>>>> b076b76ac3c58861f1c5a4d50023d472caaaf12f
